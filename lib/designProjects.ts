@@ -4,6 +4,16 @@
 export const DESIGN_PROJECTS = [
   {
     id: '01',
+    title: 'Touchef: Cooking App That Teaches as You Cook',
+    category: 'Product Design · Web App · AI',
+    year: '2026',
+    description: 'A cooking app for someone who dislikes cooking but loves good food. Photograph the fridge or a Swedish supermarket receipt and Claude lists the products; then pick time, mood and style and get four dinners for two, three at your level and one challenge. Every recipe teaches one technique, with doneness cues and a timer on each step. Cooking earns experience across seven levels and fifteen techniques, and reviews in a cooking diary shape the next menu. Runs on my own Mac through Claude Code and installs on the phone.',
+    summary: 'Fridge photo in, four dinners out, one cooking lesson in each.',
+    thumb: '/projects/thumbs/touchef.webp',
+    href: '/design/touchef',
+  },
+  {
+    id: '02',
     title: 'eventfinder: Landing Page for an Open-Source Tool',
     category: 'Landing Page · Motion · Art Direction',
     year: '2026',
@@ -14,7 +24,7 @@ export const DESIGN_PROJECTS = [
     site: 'https://mirukurun.github.io/eventfinder',
   },
   {
-    id: '02',
+    id: '03',
     title: 'Tasstur: Dog Guide & Map for Stockholm',
     category: 'Product Design · Web · PWA',
     year: '2026',
@@ -25,7 +35,7 @@ export const DESIGN_PROJECTS = [
     site: 'https://tasstur.se',
   },
   {
-    id: '03',
+    id: '04',
     title: 'Hordi Nails: Brand & Booking Site',
     category: 'Brand Identity · Web Design · Live',
     year: '2026',
@@ -36,7 +46,7 @@ export const DESIGN_PROJECTS = [
     site: 'https://hordinails.com',
   },
   {
-    id: '04',
+    id: '05',
     title: 'Voxear — Brand System',
     category: 'Brand Identity · Design System · Figma',
     year: '2026',
@@ -46,7 +56,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-brand-system',
   },
   {
-    id: '05',
+    id: '06',
     title: 'Voxear — Custom Icon Set',
     category: 'Iconography · Visual Design',
     year: '2026',
@@ -56,7 +66,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-icon-set',
   },
   {
-    id: '06',
+    id: '07',
     title: 'Voxear — Retail Display Redesign',
     category: 'Physical Design · Print Production',
     year: '2026',
@@ -66,7 +76,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-retail-display',
   },
   {
-    id: '07',
+    id: '08',
     title: 'Voxear — Document Templates & Product Sheets',
     category: 'Layout · Templates · Print',
     year: '2026',
@@ -76,7 +86,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-templates',
   },
   {
-    id: '08',
+    id: '09',
     title: 'SpaceCorps — Game Platform',
     category: 'UX/UI Design · Brand Identity',
     year: '2025',
@@ -86,7 +96,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/spacecorps',
   },
   {
-    id: '09',
+    id: '10',
     title: 'SpaceCorps — Company Website',
     category: 'Web Design · Live',
     year: '2025',
@@ -97,7 +107,7 @@ export const DESIGN_PROJECTS = [
     external: true,
   },
   {
-    id: '10',
+    id: '11',
     title: 'Queens Qoncept Clinic — Beauty Website',
     category: 'Web Design · Live',
     year: '2025',
@@ -108,7 +118,7 @@ export const DESIGN_PROJECTS = [
     external: true,
   },
   {
-    id: '11',
+    id: '12',
     title: 'Karolinska Institutet — HR Dashboard',
     category: 'UX/UI Design · Data Dashboard',
     year: '2025',
@@ -118,7 +128,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/karolinska',
   },
   {
-    id: '12',
+    id: '13',
     title: 'Ivy Interactive — Landing Page Prototype',
     category: 'UX/UI Design · Product Messaging',
     year: '2025',
@@ -128,7 +138,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/ivy',
   },
   {
-    id: '13',
+    id: '14',
     title: 'Ivy Interactive — Studio Prototype',
     category: 'UX/UI Design · App Interface',
     year: '2025',

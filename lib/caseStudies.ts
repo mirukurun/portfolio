@@ -50,6 +50,7 @@ const I = '/projects/icpress'
 const V = '/projects/tasstur'
 const X = '/projects/voxear'
 const E = '/projects/eventfinder'
+const T = '/projects/touchef'
 const vPhone = (name: string, label: string, description?: string): CaseImg => ({
   src: `${V}/m-${name}.jpg`, w: 1170, h: 2532, label, description,
 })
@@ -510,6 +511,135 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Free-to-paid funnel: map → checklist → waitlist, around my own story',
     ],
     tools: ['Positioning', 'Programmatic SEO', 'Schema.org', 'Localisation', 'Lead Magnet', 'Waitlist', 'Netlify Forms', 'PWA'],
+  },
+
+  // ─── touchef · design ───────────────────────────────────────────────
+  {
+    slug: 'touchef',
+    back: DESIGN,
+    navLabel: 'Touchef — 2026',
+    eyebrow: 'Product Design · Web App · AI',
+    title: 'Touchef',
+    deck: 'A cooking app for someone who dislikes cooking but loves good food. Photograph the fridge or a receipt, get four dinners for two, and learn one technique with each.',
+    meta: [
+      { label: 'Role', value: 'Designer · Front-end, built with an AI coding agent' },
+      { label: 'Period', value: 'December 2026' },
+      { label: 'Context', value: 'Personal app for my home, Russian interface, Swedish shops' },
+    ],
+    stats: [
+      { value: '4', label: 'dinners per menu, one of them a challenge' },
+      { value: '15', label: 'cooking techniques tracked' },
+      { value: '7', label: 'cook levels, beginner to chef' },
+    ],
+    quote: 'Every dinner is a small lesson: one technique you keep for the next dish.',
+    quoteAfter: 0,
+    sections: [
+      {
+        title: 'Whatever there is, we eat',
+        lede: 'The name and the headline make the same promise: no shopping trip, no plan, just what is already at home. Next to it, a fork twirls pasta while the ingredients fly apart.',
+        more: [
+          'Four numbered sections in four colour bands: cream for the start, rust for the fridge, cream for the menu, deep green for progress',
+          'Prata in capitals for headings, Playfair italic for small annotations, Jost for the body; all three cover Cyrillic',
+          'Pill buttons and a vertical section mark at the left edge of each band',
+          'On a phone the pasta plays once per visit, then folds away and leaves the text',
+          'With reduced motion turned on, the video is replaced by a still frame',
+        ],
+        layout: 'wide',
+        images: [
+          { src: `${T}/d-hero.jpg`, w: 1440, h: 900, label: 'Start', description: 'Two ways in: a photo of the fridge or a scan of a receipt.' },
+        ],
+      },
+      {
+        title: 'The fridge from a photo',
+        lede: 'One photo of the shelves or a supermarket receipt becomes a list of products. Claude reads Swedish packaging and decodes receipt abbreviations, so MELLANMJÖLK 1,5% becomes milk.',
+        more: [
+          'Receipt lines that are not food (bottle deposit, bags, discounts, VAT) are skipped',
+          'Every product keeps its Swedish name next to the Russian one, so it is easy to find in the shop',
+          'Each item gets a shelf life; when it runs low the label changes to “eat soon”, and those items go first into the next menu',
+          'Products can also be added by hand',
+          'The list fills in while Claude is still answering, so a 30-second wait shows progress instead of a spinner',
+        ],
+        layout: 'wide',
+        images: [
+          { src: `${T}/d-fridge.jpg`, w: 1440, h: 900, label: 'Fridge', description: '15 products by category, one marked “eat soon”.' },
+        ],
+      },
+      {
+        title: 'A menu at your level',
+        lede: 'Pick time, mood and style, and get four cards: three dishes at the level you have reached and one challenge a step above.',
+        more: [
+          'Each card shows time, style, five-dot difficulty, the technique it trains and why it suits today',
+          'At most two things to buy, and only what a normal Swedish supermarket stocks: kvarg instead of tvorog, gräddfil instead of smetana',
+          'Past reviews shape the next menu: too bland means more salt next time, too hard means no step up',
+          'The menu comes first and fast; the full recipe is written only for the dish you open',
+        ],
+        layout: 'wide',
+        images: [
+          { src: `${T}/d-cards.jpg`, w: 1440, h: 900, label: 'Menu', description: 'Three dishes at level 1–2 and one challenge.' },
+        ],
+      },
+      {
+        title: 'Steps for a beginner',
+        lede: 'A recipe here assumes nothing. Every step says how to tell it is done, by colour, smell, sound or texture, and has its own timer.',
+        more: [
+          'A green “lesson of the day” panel explains the technique and where else it works',
+          'Ingredients list the Swedish name, and what is missing is marked in rust with a one-tap shopping list',
+          'Equipment is listed up front, and the dish is planned to leave few pans to wash',
+          'A “how not to mess up” note names the one mistake beginners make with this dish',
+          'Every opened recipe is saved to a recipe book that also works offline',
+        ],
+        layout: 'grid2',
+        images: [
+          { src: `${T}/d-recipe.jpg`, w: 1440, h: 900, label: 'Recipe', description: 'The dish, its lesson, then ingredients.' },
+          { src: `${T}/d-recipe2.jpg`, w: 1440, h: 900, label: 'Steps', description: 'Each step with a doneness cue and a timer.' },
+        ],
+      },
+      {
+        title: 'From the stove to the restaurant',
+        lede: 'Cooking earns experience. Seven levels lead from “beginner at the stove” to “chef-restaurateur”, and each level raises how hard the suggested dishes get.',
+        more: [
+          'Fifteen techniques, from knife work and frying to emulsions and plating, fill up as dishes train them',
+          'Badges for the first dinner, five and twenty dishes, a week at the stove and similar',
+          'After cooking, a short review: taste, ease, what was missing (salt, acid, heat, crunch) and whether to cook it again',
+          'The diary keeps those reviews and a note for next time',
+        ],
+        layout: 'grid2',
+        images: [
+          { src: `${T}/d-progress.jpg`, w: 1440, h: 900, label: 'Progress', description: 'Level, techniques and badges.' },
+          { src: `${T}/d-diary.jpg`, w: 1440, h: 900, label: 'Diary', description: 'Reviews, favourites and the recipe book.' },
+        ],
+      },
+      {
+        title: 'Under the hood',
+        lede: 'Touchef runs on my Mac and calls the Claude Code I already have, so there is no API key and no bill per request. A tunnel puts it on its own domain for my phone.',
+        more: [
+          'Every call to Claude returns JSON checked against a schema: products, menu cards, full recipe',
+          'The progress bar follows what Claude is actually doing (thinking, writing, listing) and how long past runs took',
+          'A password with rate limits guards the site, and every login attempt is logged',
+          'Installed on the phone as an app; if the Mac is asleep it still opens the recipe book, favourites and fridge',
+        ],
+      },
+      {
+        title: 'On a phone',
+        lede: 'This is mostly used in the kitchen, so every section was laid out for a phone first: one column, large tap targets, timers that stay in view.',
+        layout: 'phones',
+        images: [
+          { src: `${T}/m-hero.jpg`, w: 1170, h: 2532, label: 'Start', description: 'The pasta plays once, then folds away.' },
+          { src: `${T}/m-fridge.jpg`, w: 1170, h: 2532, label: 'Fridge', description: 'Photo, receipt or by hand.' },
+          { src: `${T}/m-cards.jpg`, w: 1170, h: 2532, label: 'Menu', description: 'One card per dish.' },
+          { src: `${T}/m-recipe.jpg`, w: 1170, h: 2532, label: 'Recipe', description: 'The lesson before the steps.' },
+        ],
+      },
+    ],
+    points: [
+      'Product idea from my own kitchen: cook from what is at home, learn while doing it',
+      'Photo and receipt scanning with Swedish packaging and receipt abbreviations',
+      'Menus tuned to cook level and past reviews, with one challenge dish each time',
+      'Beginner recipes: doneness cues, timers, a lesson and a common-mistake note per dish',
+      'Levels, techniques, badges and a cooking diary',
+      'Runs on my own machine through Claude Code; installable, works offline for saved recipes',
+    ],
+    tools: ['Product Design', 'UX/UI', 'React', 'Vite', 'Node / Express', 'Claude Code', 'PWA', 'Cloudflare Tunnel'],
   },
 
   // ─── eventfinder · design ───────────────────────────────────────────
