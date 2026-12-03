@@ -590,10 +590,9 @@ export const CASE_STUDIES: CaseStudy[] = [
           'A “how not to mess up” note names the one mistake beginners make with this dish',
           'Every opened recipe is saved to a recipe book that also works offline',
         ],
-        layout: 'grid2',
+        layout: 'wide',
         images: [
-          { src: `${T}/d-recipe.jpg`, w: 1440, h: 900, label: 'Recipe', description: 'The dish, its lesson, then ingredients.' },
-          { src: `${T}/d-recipe2.jpg`, w: 1440, h: 900, label: 'Steps', description: 'Each step with a doneness cue and a timer.' },
+          { src: `${T}/d-recipe.jpg`, w: 1440, h: 900, label: 'Recipe', description: 'The dish, its lesson, then ingredients and steps.' },
         ],
       },
       {
@@ -605,10 +604,9 @@ export const CASE_STUDIES: CaseStudy[] = [
           'After cooking, a short review: taste, ease, what was missing (salt, acid, heat, crunch) and whether to cook it again',
           'The diary keeps those reviews and a note for next time',
         ],
-        layout: 'grid2',
+        layout: 'wide',
         images: [
           { src: `${T}/d-progress.jpg`, w: 1440, h: 900, label: 'Progress', description: 'Level, techniques and badges.' },
-          { src: `${T}/d-diary.jpg`, w: 1440, h: 900, label: 'Diary', description: 'Reviews, favourites and the recipe book.' },
         ],
       },
       {
@@ -627,8 +625,6 @@ export const CASE_STUDIES: CaseStudy[] = [
         layout: 'phones',
         images: [
           { src: `${T}/m-hero.jpg`, w: 1170, h: 2532, label: 'Start', description: 'The pasta plays once, then folds away.' },
-          { src: `${T}/m-fridge.jpg`, w: 1170, h: 2532, label: 'Fridge', description: 'Photo, receipt or by hand.' },
-          { src: `${T}/m-cards.jpg`, w: 1170, h: 2532, label: 'Menu', description: 'One card per dish.' },
           { src: `${T}/m-recipe.jpg`, w: 1170, h: 2532, label: 'Recipe', description: 'The lesson before the steps.' },
         ],
       },
