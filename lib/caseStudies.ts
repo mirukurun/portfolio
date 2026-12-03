@@ -539,6 +539,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         title: 'Whatever there is, we eat',
         lede: 'The name and the headline make the same promise: no shopping trip, no plan, just what is already at home. Next to it, a fork twirls pasta while the ingredients fly apart.',
         more: [
+          'I generated the pasta video with AI, on a transparent background so it sits straight on the page',
           'Four numbered sections in four colour bands: cream for the start, rust for the fridge, cream for the menu, deep green for progress',
           'Prata in capitals for headings, Playfair italic for small annotations, Jost for the body; all three cover Cyrillic',
           'Pill buttons and a vertical section mark at the left edge of each band',
