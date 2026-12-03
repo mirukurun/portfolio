@@ -4,6 +4,16 @@
 export const DESIGN_PROJECTS = [
   {
     id: '01',
+    title: 'Dressmatch: Choosing a Dress Without the Grid',
+    category: 'Product Concept · UX/UI · Prototype',
+    year: '2026',
+    description: 'A concept for choosing one dress out of hundreds across several stores. You swipe one style at a time with all its colours inside the card, liked dresses face off in duels until four are left, and prices appear only in the final. Size and colour tips run on fixed rules and say what they are based on. A paid fitting room shows the finalists on your own photo, only at the end where the decision happens.',
+    summary: 'Swipe, duel, final four: picking a dress without a grid or prices.',
+    thumb: '/projects/thumbs/dressmatch.webp',
+    href: '/design/dressmatch',
+  },
+  {
+    id: '02',
     title: 'Touchef: Cooking App That Teaches as You Cook',
     category: 'Product Design · Web App · AI',
     year: '2026',
@@ -13,7 +23,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/touchef',
   },
   {
-    id: '02',
+    id: '03',
     title: 'eventfinder: Landing Page for an Open-Source Tool',
     category: 'Landing Page · Motion · Art Direction',
     year: '2026',
@@ -24,7 +34,7 @@ export const DESIGN_PROJECTS = [
     site: 'https://mirukurun.github.io/eventfinder',
   },
   {
-    id: '03',
+    id: '04',
     title: 'Tasstur: Dog Guide & Map for Stockholm',
     category: 'Product Design · Web · PWA',
     year: '2026',
@@ -35,7 +45,7 @@ export const DESIGN_PROJECTS = [
     site: 'https://tasstur.se',
   },
   {
-    id: '04',
+    id: '05',
     title: 'Hordi Nails: Brand & Booking Site',
     category: 'Brand Identity · Web Design · Live',
     year: '2026',
@@ -46,7 +56,7 @@ export const DESIGN_PROJECTS = [
     site: 'https://hordinails.com',
   },
   {
-    id: '05',
+    id: '06',
     title: 'Voxear — Brand System',
     category: 'Brand Identity · Design System · Figma',
     year: '2026',
@@ -56,7 +66,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-brand-system',
   },
   {
-    id: '06',
+    id: '07',
     title: 'Voxear — Custom Icon Set',
     category: 'Iconography · Visual Design',
     year: '2026',
@@ -66,7 +76,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-icon-set',
   },
   {
-    id: '07',
+    id: '08',
     title: 'Voxear — Retail Display Redesign',
     category: 'Physical Design · Print Production',
     year: '2026',
@@ -76,7 +86,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-retail-display',
   },
   {
-    id: '08',
+    id: '09',
     title: 'Voxear — Document Templates & Product Sheets',
     category: 'Layout · Templates · Print',
     year: '2026',
@@ -86,7 +96,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/voxear-templates',
   },
   {
-    id: '09',
+    id: '10',
     title: 'SpaceCorps — Game Platform',
     category: 'UX/UI Design · Brand Identity',
     year: '2025',
@@ -96,7 +106,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/spacecorps',
   },
   {
-    id: '10',
+    id: '11',
     title: 'SpaceCorps — Company Website',
     category: 'Web Design · Live',
     year: '2025',
@@ -107,7 +117,7 @@ export const DESIGN_PROJECTS = [
     external: true,
   },
   {
-    id: '11',
+    id: '12',
     title: 'Queens Qoncept Clinic — Beauty Website',
     category: 'Web Design · Live',
     year: '2025',
@@ -118,7 +128,7 @@ export const DESIGN_PROJECTS = [
     external: true,
   },
   {
-    id: '12',
+    id: '13',
     title: 'Karolinska Institutet — HR Dashboard',
     category: 'UX/UI Design · Data Dashboard',
     year: '2025',
@@ -128,7 +138,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/karolinska',
   },
   {
-    id: '13',
+    id: '14',
     title: 'Ivy Interactive — Landing Page Prototype',
     category: 'UX/UI Design · Product Messaging',
     year: '2025',
@@ -138,7 +148,7 @@ export const DESIGN_PROJECTS = [
     href: '/design/ivy',
   },
   {
-    id: '14',
+    id: '15',
     title: 'Ivy Interactive — Studio Prototype',
     category: 'UX/UI Design · App Interface',
     year: '2025',

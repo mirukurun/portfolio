@@ -50,6 +50,7 @@ const I = '/projects/icpress'
 const V = '/projects/tasstur'
 const X = '/projects/voxear'
 const E = '/projects/eventfinder'
+const DM = '/projects/dressmatch'
 const T = '/projects/touchef'
 const vPhone = (name: string, label: string, description?: string): CaseImg => ({
   src: `${V}/m-${name}.jpg`, w: 1170, h: 2532, label, description,
@@ -523,7 +524,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     deck: 'A cooking app for someone who dislikes cooking but loves good food. Photograph the fridge or a receipt, get four dinners for two, and learn one technique with each.',
     meta: [
       { label: 'Role', value: 'Designer · Front-end, built with an AI coding agent' },
-      { label: 'Period', value: 'December 2026' },
+      { label: 'Period', value: 'November–December 2026' },
       { label: 'Context', value: 'Personal app for my home, Russian interface, Swedish shops' },
     ],
     stats: [
@@ -640,6 +641,106 @@ export const CASE_STUDIES: CaseStudy[] = [
       'Runs on my own machine through Claude Code; installable, works offline for saved recipes',
     ],
     tools: ['Product Design', 'UX/UI', 'React', 'Vite', 'Node / Express', 'Claude Code', 'PWA', 'Cloudflare Tunnel'],
+  },
+
+  // ─── Dressmatch · design ────────────────────────────────────────────
+  {
+    slug: 'dressmatch-design',
+    back: DESIGN,
+    navLabel: 'Dressmatch — 2026',
+    eyebrow: 'Product Concept · UX/UI · Prototype',
+    title: 'Dressmatch',
+    deck: 'A way to pick one dress out of hundreds without a grid: swipe one style at a time, settle it in duels, and see prices only for your final four.',
+    meta: [
+      { label: 'Role', value: 'Concept · Product Designer · Prototype, built with an AI coding agent' },
+      { label: 'Period', value: 'November–December 2026' },
+      { label: 'Context', value: 'Concept, started from my own search for a dress under €100' },
+    ],
+    stats: [
+      { value: '95', label: 'styles, merged from 145 colour variants' },
+      { value: '4', label: 'finalists at the end' },
+      { value: '0', label: 'prices before the final' },
+    ],
+    quote: 'People don’t need more filters. They need fewer decisions at a time.',
+    quoteAfter: 0,
+    sections: [
+      {
+        title: 'One dress, from every store',
+        lede: 'It started with one online shop and 270 dresses under €100. A grid with filters felt like work, and a “−65 %” badge made me like the deal, not the dress. So the product asks one question at a time and has an end.',
+        more: [
+          'Swipe, duel, final: three steps instead of a catalogue page',
+          'Look: a dim studio with a chrome rack, a soft liquid logo, a monospace face for everything else',
+          'One signal colour, yellow, used only for tags and the main button, so the dresses are the only colour on screen',
+          'The rack in the background is an AI-generated scene; it sharpens into view as you scroll',
+        ],
+        layout: 'wide',
+        images: [
+          { src: `${DM}/d-hero.jpg`, w: 1440, h: 900, label: 'Landing', description: 'No prices, your size, your colour.' },
+        ],
+      },
+      {
+        title: 'Swipe a style, not a product',
+        lede: 'One style per screen. All its colours live inside the card and switch with the arrows, so a dress in five colours is one decision, not five. A like keeps the colour on screen; a pass removes the style.',
+        more: [
+          'The card tilts and stamps “yes” or “no” as you drag it',
+          'No prices in the feed: the choice is about the dress',
+          'Under the name: colour, variant count and the sizes in stock',
+          'Undo is always one tap away',
+        ],
+        layout: 'wide',
+        images: [
+          { src: `${DM}/d-swipe.jpg`, w: 1440, h: 900, label: 'Swipe', description: 'Dragging right stamps a “yes”.' },
+        ],
+      },
+      {
+        title: 'Duels until four are left',
+        lede: 'Liked dresses meet in pairs: pick one of two until four finalists remain. A short knockout is easier than ranking twenty likes in your head.',
+        more: [
+          'The counter shows the round and how many are left: “round 1 · 9 left → 4”',
+          'Odd one out goes through without a pair',
+          'The final links straight to the dress in the store',
+        ],
+        layout: 'grid2',
+        images: [
+          { src: `${DM}/d-duel.jpg`, w: 1440, h: 900, label: 'Duel', description: 'One of two.' },
+          { src: `${DM}/d-final.jpg`, w: 1440, h: 900, label: 'Final', description: 'Your four, with sizes in stock.' },
+        ],
+      },
+      {
+        title: 'A fitting room for the final four',
+        lede: 'Trying a dress on your own photo costs money per image, so it happens only for the finalists, not on every swipe. Next to the picture, the size tip says how it will actually fit.',
+        more: [
+          'Three panels: finalists and your stores on the left, you in the dress in the middle, the look and the fit on the right',
+          'Add shoes or a bag from your own wardrobe to see the whole look',
+          'Fit and style in plain words: “Size S — stretchy fabric, it will hug the figure”, “matches your cool winter palette”',
+          'Every image is marked as a visualisation; the photos are kept for 30 days and can be deleted with one tap',
+          'Size and colour advice run on fixed rules (size charts, fabric keywords, a colour dictionary), not on AI',
+        ],
+        layout: 'wide',
+        images: [
+          { src: `${DM}/d-tryon.jpg`, w: 1440, h: 900, label: 'Fitting room', description: 'The look, the price and the fit, in one view.' },
+        ],
+      },
+      {
+        title: 'On a phone',
+        lede: 'Most people would use it on a phone, so the swipe, the final and the fitting room each have their own mobile layout.',
+        layout: 'phones',
+        images: [
+          { src: `${DM}/m-hero.jpg`, w: 1170, h: 2532, label: 'Landing' },
+          { src: `${DM}/m-swipe.jpg`, w: 1170, h: 2532, label: 'Swipe', description: 'Big thumb buttons.' },
+          { src: `${DM}/m-final.jpg`, w: 1170, h: 2532, label: 'Final', description: 'Four in a 2×2 grid.' },
+          { src: `${DM}/m-tryon.jpg`, w: 1170, h: 2532, label: 'Fitting room', description: 'Tools along the side.' },
+        ],
+      },
+    ],
+    points: [
+      'Turned a real shopping problem into a flow with an end: swipe, duel, final four',
+      'Colours merged into one card per style, prices hidden until the final',
+      'Paid AI try-on placed only where the decision happens, on the finalists',
+      'Size and colour advice that explains itself, built on rules rather than AI',
+      'Visual system: dim studio, liquid logo, monospace type, one yellow signal; English, Russian and Swedish',
+    ],
+    tools: ['Product Concept', 'UX/UI Design', 'Prototyping', 'HTML / CSS / JS', 'AI Image Generation', 'Claude Code'],
   },
 
   // ─── eventfinder · design ───────────────────────────────────────────
